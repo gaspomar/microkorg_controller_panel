@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "microkorg_midi_footprints") (type "KiCad") (uri "D:/home/projects/microkorg-midi-controller/kicad/libraries/microkorg_midi_footprints.pretty") (options "") (descr ""))
+	(lib (name ".microkorg_midi_footprints") (type "KiCad") (uri "D:/home/projects/microkorg-midi-controller/kicad/libraries/.microkorg_midi_footprints.pretty") (options "") (descr ""))
+)

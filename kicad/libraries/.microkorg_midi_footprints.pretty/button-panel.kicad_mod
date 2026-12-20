@@ -1,0 +1,118 @@
+(footprint "button-panel"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -5.8 -0.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e23a6499-8e63-4344-88d0-778372799b5d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "button-panel"
+		(at 0 1.6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2a8cec10-2a3d-42ec-87cd-ecb550db35a5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c548aaac-7020-47e4-b48e-32b5b800fe10")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8da6f32e-1cc2-4470-999a-d966d494d54f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.4 -8.9)
+		(end 2.6 -2.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "610fdf29-94f9-436c-bfdb-d1d81949a741")
+	)
+	(fp_rect
+		(start -3.7 -2.8)
+		(end -0.5 -1.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "18dce6ee-f38d-4585-b2b8-66d0085e1cd1")
+	)
+	(fp_rect
+		(start -0.1 -2.8)
+		(end 3.1 -1.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2efc6d0b-85d2-4b5c-a681-e409ec548043")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 3.1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "73b22935-36b7-45ad-92f2-eea9a617daf5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.1 -2)
+		(size 3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "022426ee-60cf-4fad-b4d9-6c11ab75829e")
+	)
+	(pad "2" smd roundrect
+		(at 1.5 -2)
+		(size 3 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "f403d644-ce87-4fb6-8d03-6dc3bb019939")
+	)
+	(embedded_fonts no)
+)

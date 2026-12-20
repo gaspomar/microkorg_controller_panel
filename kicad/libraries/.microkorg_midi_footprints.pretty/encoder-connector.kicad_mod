@@ -1,0 +1,194 @@
+(footprint "encoder-connector"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
+	(tags "Through hole pin header THT 1x03 2.54mm single row")
+	(property "Reference" "REF**"
+		(at -6.5 14.9 0)
+		(layer "F.SilkS")
+		(uuid "e30b1d25-0c25-42c1-9143-5945dc7e61f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "encoder-connector"
+		(at -0.25 0 180)
+		(layer "F.Fab")
+		(uuid "b47d572e-aedc-4ce9-8552-5e93fc615f26")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e0b09ac2-2db0-48d3-96a4-35c1c86f690c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "06a77bd8-129e-44f8-9735-ec16a49ce3da")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "connector/pin_header_socket"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7eea9053-b3a8-481b-a44a-cc80d6bb8dea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 4.5 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "eb3fa87a-16d6-4f7d-afe7-a1c0d1ea78c9")
+	)
+	(fp_line
+		(start -3.75 16.4)
+		(end -3.75 15.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ac381757-f419-4b1e-a026-1dc509c1ac4c")
+	)
+	(fp_line
+		(start -3.75 16.4)
+		(end -2.75 16.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "39c3fe5c-3647-4fb0-b8a3-efb0c8ec6c80")
+	)
+	(fp_rect
+		(start -3.75 13.4)
+		(end 3.75 16.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8153b70e-91cd-40a0-86af-12d70fbd86c2")
+	)
+	(fp_text user "B"
+		(at -2.94 18.15 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "175b8dac-990b-4d7c-8126-4ab05d4df7a2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "C"
+		(at -0.69 18.15 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1445589c-47ee-4e24-b622-31f56e37c13d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "A"
+		(at 2.06 18.15 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d3a19fd8-6904-40b2-953f-334d800cdd3e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.25 2 180)
+		(layer "F.Fab")
+		(uuid "f40a8aaa-ff08-4360-ae98-75f5ae39a0d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "A" thru_hole circle
+		(at 2.56 14.9 90)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6f8aeccc-c6cb-41b9-a17d-bd1ad8092b70")
+	)
+	(pad "B" thru_hole circle
+		(at -2.52 14.9 90)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b5cb4ae5-cad3-4c01-9eae-9028692ab1e3")
+	)
+	(pad "C" thru_hole circle
+		(at 0.02 14.9 90)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "24322c9f-1b87-49b8-96f6-213b4e937ff4")
+	)
+	(embedded_fonts no)
+	(model "D:/home/projects/microkorg-midi-controller/kicad/libraries/parts/potentiometer/WH148 PH1 Single-Joint Potentiometer Modeled.step"
+		(offset
+			(xyz 0 0 -12)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -180 -0)
+		)
+	)
+)

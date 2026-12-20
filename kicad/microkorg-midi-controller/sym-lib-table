@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name ".microkorg_midi_symbols") (type "KiCad") (uri "D:/home/projects/microkorg-midi-controller/kicad/libraries/.microkorg_midi_symbols.kicad_sym") (options "") (descr ""))
+)

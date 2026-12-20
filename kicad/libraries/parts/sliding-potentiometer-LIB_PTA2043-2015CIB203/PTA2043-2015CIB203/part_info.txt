@@ -1,0 +1,9 @@
+Manufacturer=Bourns
+PartNumber=PTA2043-2015CIB203
+PartCategory=Variable Resistor
+PackageCategory=Other
+PinCount=7
+Version=1.6
+Released=2023-04-17 06:12:55
+Downloaded=2026-06-14 12:19:01
+3D=Y
